@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Hogwarts Stundenplan (Chaos-Version)</title>
+    <style>
+        :root {
+            --gryffindor-red: #740001;
+            --hogwarts-gold: #eeba30;
+            --parchment: #f4ebd0;
+            --ink: #2a2118;
+        }
+
+        body {
+            background-color: #1a1a1a;
+            color: var(--ink);
+            font-family: 'Times New Roman', serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        table {
+            background-color: var(--parchment);
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 900px;
+            border: 3px solid var(--ink);
+            box-shadow: 0 0 20px rgba(238, 186, 48, 0.3);
+        }
+
+        caption {
+            font-size: 1.8rem;
+            color: var(--hogwarts-gold);
+            margin-bottom: 15px;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+        th, td {
+            border: 1px solid var(--ink);
+            padding: 15px;
+            text-align: center;
+        }
+
+        thead {
+            background-color: var(--gryffindor-red);
+            color: var(--hogwarts-gold);
+        }
+
+        .double-hour {
+            background-color: rgba(116, 0, 1, 0.1);
+            font-weight: bold;
+        }
+
+        .troll-alert {
+            background-color: #4a5d23;
+            color: #d4e157;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        tr:hover {
+            background-color: rgba(238, 186, 48, 0.2);
+        }
+
+        .time-col {
+            background-color: rgba(0,0,0,0.05);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <caption>Hogwarts Stundenplan (bitte nicht Snape sagen)</caption>
+        <thead>
+            <tr>
+                <th>Stunde</th>
+                <th>Montag</th>
+                <th>Dienstag</th>
+                <th>Mittwoch</th>
+                <th>Donnerstag</th>
+                <th>Freitag</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="time-col">08:00 - 09:30</td>
+                <td rowspan="2" class="double-hour">🧪 Zaubertränke<br>(Snape starrt böse)</td>
+                <td>🪄 Verwandlung</td>
+                <td>🧹 Besenflug</td>
+                <td>📜 Geschichte</td>
+                <td>📖 Wahrsagen</td>
+            </tr>
+
+            <tr>
+                <td class="time-col">09:45 - 11:15</td>
+                <td>🦉 Eulen-Post</td>
+                <td>🌿 Kräuterkunde</td>
+                <td>🏰 Alte Runen</td>
+                <td>🐱 Verwandlung</td>
+            </tr>
+
+            <tr>
+                <td class="time-col">11:30 - 13:00</td>
+                <td>⚔️ Verteidigung</td>
+                <td>🧪 Tränke</td>
+                <td colspan="2" class="troll-alert">👹 Unterricht fällt aus – Troll im Dungeon</td>
+                <td>🛡️ Verteidigung</td>
+            </tr>
+
+            <tr>
+                <td class="time-col">13:30 - 15:00</td>
+                <td>🥪 Mittagspause</td>
+                <td>🥪 Mittagspause</td>
+                <td>🥪 Mittagspause</td>
+                <td>🥪 Mittagspause</td>
+                <td rowspan="2" class="double-hour">🌿 Kräuterkunde<br>(Vorsicht: Alraunen!)</td>
+            </tr>
+
+            <tr>
+                <td class="time-col">15:15 - 16:45</td>
+                <td>🐈 Verwandlung</td>
+                <td>🌙 Astronomie</td>
+                <td>✨ Zauberkunst</td>
+                <td>🧁 Hauselfen-Kunde</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
